@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — Gravar Inspeção</title>
+  <style>
+    :root {
+      --azul: #004ba7;
+      --deep-azul: #00377f;
+      --tint: #e8f3ff;
+      --ink: #242747;
+      --muted: #545a73;
+      --border: #dce0ee;
+      --page: #f6f7fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font: 1rem/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      color: white;
+      background: linear-gradient(118deg, var(--azul), var(--deep-azul));
+    }
+    .wrap { max-width: 50rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
+    header .wrap { padding-block: clamp(2.25rem, 7vw, 4.25rem); }
+    h1, h2, p { margin-top: 0; }
+    h1 { margin-bottom: .35rem; font-size: clamp(1.85rem, 6vw, 2.8rem); line-height: 1.2; }
+    header p { margin: 0; color: #e8eaf6; font-size: 1.1rem; }
+    main.wrap { padding-block: 1.5rem 1rem; }
+    .highlight {
+      margin-bottom: 1rem;
+      padding: 1.15rem clamp(1rem, 3vw, 1.5rem);
+      background: var(--tint);
+      border: 1px solid var(--border);
+      border-inline-start: .3rem solid var(--azul);
+      border-radius: .65rem;
+    }
+    section {
+      margin-block: 1rem;
+      padding: clamp(1rem, 4vw, 1.65rem);
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: .75rem;
+    }
+    h2 { color: var(--deep-azul); line-height: 1.3; font-size: 1.3rem; margin-bottom: .75rem; }
+    p { margin-bottom: .9rem; }
+    p:last-child { margin-bottom: 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { padding: .65rem .55rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+    thead th { background: var(--tint); color: var(--deep-azul); }
+    tbody th { width: 27%; color: var(--deep-azul); }
+    tr:last-child > * { border-bottom-width: 0; }
+    footer { color: var(--muted); padding-block: .25rem 2rem; font-size: .95rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+    a { color: var(--deep-azul); overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--azul); outline-offset: .2rem; }
+    @media (max-width: 24rem) {
+      table { font-size: .93rem; }
+      th, td { padding-inline: .4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Política de Privacidade</h1>
+      <p>Gravar Inspeção</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="highlight">
+      <p>O app Gravar Inspeção permite que você registre inspeções no aparelho, mesmo sem conexão. O aplicativo não pede conta e não envia inspeções, diagnósticos ou informações de uso a um servidor do desenvolvedor.</p>
+    </div>
+    <section aria-labelledby="dados">
+      <h2 id="dados">Dados guardados no aparelho</h2>
+      <p>O app guarda o título, a descrição, o nome opcional do inspetor, as datas e o status da inspeção. Áudios, fotos, vídeos e coordenadas associadas ficam no armazenamento privado do app. Se você escolher lembrar o nome do inspetor, ele fica nas preferências locais.</p>
+      <table>
+        <thead>
+          <tr><th scope="col">Permissão</th><th scope="col">Como o app usa</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Microfone</th><td>O app inicia a gravação ao criar uma inspeção. Você pode pausar o áudio e continuar quando quiser. No Android, uma notificação indica a gravação em segundo plano.</td></tr>
+          <tr><th scope="row">Câmera</th><td>A câmera captura fotos e vídeos conforme suas ações. A data, a hora e as coordenadas disponíveis ficam visíveis na imagem, inclusive em cópias compartilhadas. O vídeo pode incluir áudio.</td></tr>
+          <tr><th scope="row">Localização</th><td>A localização durante o uso associa coordenadas à mídia, quando disponíveis. O serviço de localização do sistema pode usar seus próprios recursos de posicionamento conforme as configurações do aparelho.</td></tr>
+          <tr><th scope="row">Notificações</th><td>As notificações mostram a atividade do serviço de gravação.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section aria-labelledby="compartilhamento">
+      <h2 id="compartilhamento">Compartilhamento, exclusão e retenção</h2>
+      <p>A exportação cria um ZIP no aparelho, com mídias e um manifesto que pode conter localização e identificação do inspetor. O envio ou salvamento em outro local depende da escolha que você fizer no seletor de compartilhamento do sistema. A partir daí, o destino que você escolher aplica suas próprias regras de retenção e privacidade.</p>
+      <p>No Android, a opção <strong>Salvar em Downloads</strong> cria cópias das mídias em uma pasta compartilhada no aparelho. Essas cópias podem conter localização e ficam acessíveis pelo gerenciador de arquivos e por aplicativos com acesso à pasta.</p>
+      <p>Os registros ficam no aparelho até serem excluídos ou até que os dados do app sejam apagados. Excluir uma inspeção remove seus registros e mídias privadas. Cópias em Downloads, ZIPs já gerados e arquivos compartilhados precisam ser removidos separadamente. O app não inclui um serviço próprio de backup. O release Android desativa o backup automático dos dados do aplicativo e exclui seus dados privados das regras de transferência do Android 12 ou superior.</p>
+    </section>
+    <section aria-labelledby="contato">
+      <h2 id="contato">Contato</h2>
+      <p>Para dúvidas sobre privacidade, escreva para <a href="mailto:rodrigobritosst@gmail.com">rodrigobritosst@gmail.com</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Última atualização em <time datetime="2026-12-31">31 de dezembro de 2026</time></span>
+      <a href="mailto:rodrigobritosst@gmail.com">Contato por e-mail</a>
+    </div>
+  </footer>
+</body>
+</html>
